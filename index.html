@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#ffffff" />
+        <title>Kamil — Beranda</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <a class="logo" href="index.html">Kamil</a>
+                <nav class="nav">
+                    <a href="index.html" aria-current="page">Home</a>
+                    <a href="aboutme.html">About Me</a>
+                    <a href="#kontak">Kontak</a>
+                    <a href="myskill.html">Skill</a>
+                </nav>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" aria-pressed="false">🌙</button>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Halo, aku Kamil</h1>
+                    <p class="lead">Pelajar SMAN 37 — suka eksplorasi teknologi, teknik, dan fakta-fakta menarik.</p>
+                    <p class="actions">
+                        <a class="btn" href="aboutme.html">Tentang Saya</a>
+                        <a class="btn btn-outline" href="#kontak">Kontak</a>
+                    </p>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=60" alt="Workplace" />
+                </div>
+            </section>
+
+            <section class="grid">
+                <article class="card">
+                    <h3>Proyek</h3>
+                    <p>Eksperimen kecil dengan HTML/CSS, belajar pemrograman, dan eksplorasi alat digital.</p>
+                </article>
+                <article class="card">
+                    <h3>Hobi</h3>
+                    <p>Mencari fakta random di YouTube, membaca, dan bereksperimen dengan teknologi.</p>
+                </article>
+                <article class="card">
+                    <h3>Cita-cita</h3>
+                    <p>Masuk ITB — jurusan Komputer atau Teknik Mesin.</p>
+                </article>
+            </section>
+
+            <section id="kontak" class="card contact-card">
+                <h2>Kontak</h2>
+                <form class="form" action="#" method="post" novalidate>
+                    <label for="nama">Nama</label>
+                    <input id="nama" name="nama" type="text" placeholder="Namamu" required />
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="email@contoh.com" required />
+
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan..."></textarea>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Kirim</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>&copy; 2025 Kamil. Semua Hak Dilindungi.</p>
+            </div>
+        </footer>
+    </body>
+</html>
